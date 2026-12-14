@@ -14,11 +14,11 @@ POSTED_FILE = "posted_videos.txt"
 RULES = [
 
     {
-        "keywords": ["dream realm", "dream realm!", "king croaker", "snow stomper", "gloommaw", "doomscourge", "lady starfallen", "sarethiel", "illucia", "midnight harvester"],
+        "keywords": ["dream realm", "dream realm!", "king croaker", "snow stomper", "gloommaw", "doomscourge", "lady starfallen", "sarethiel", "illucia", "midnight harvester", "novik", "mirage frostpike", "marshtoad", "talking root", "snow stomper"],
         "secret_name": "WEBHOOK_DR"
     },
     {
-        "keywords": ["supreme arena", "suprem arena!"],
+        "keywords": ["supreme arena", "suprem arena!", "supreme league"],
         "secret_name": "WEBHOOK_SUPREME_ARENA"
     },
     {
